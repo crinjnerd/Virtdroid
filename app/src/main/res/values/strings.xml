@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">ArmVirt</string>
+    <string name="nav_dashboard">Overview</string>
+    <string name="nav_vms">Machines</string>
+    <string name="nav_images">Images</string>
+    <string name="nav_runtime">Launch</string>
+
+    <string name="dashboard_title">ARM64 Host Probe</string>
+    <string name="dashboard_reprobe">Re-probe</string>
+    <string name="dashboard_hardware_telemetry">Hardware Telemetry</string>
+    <string name="dashboard_hypervisor_checks">Hypervisor &amp; AVF Checks</string>
+    <string name="dashboard_cpu_extensions">CPU ISA Extensions</string>
+    <string name="dashboard_quick_profiles">VM Profiles</string>
+
+    <string name="vms_title">Virtual Machines</string>
+    <string name="vms_new_profile">New VM</string>
+    <string name="vms_empty_title">No VM profiles configured</string>
+    <string name="vms_empty_subtitle">Create an ARM64 Linux or Microdroid profile to configure vCPUs, RAM, VirtIO devices, and boot images.</string>
+
+    <string name="editor_title_new">New ARM64 VM</string>
+    <string name="editor_title_edit">Configure VM</string>
+    <string name="editor_save">Save Profile</string>
+    <string name="editor_delete">Delete VM</string>
+    <string name="editor_duplicate">Duplicate</string>
+    <string name="editor_launch_tab">Pre-Flight &amp; Launch</string>
+
+    <string name="images_title">Kernel &amp; Disk Images</string>
+    <string name="images_import">Import Image</string>
+    <string name="images_empty_title">No boot images imported</string>
+    <string name="images_empty_subtitle">Use Android\'s zero-permission document picker to import ARM64 Linux Image kernels, initramfs archives, or QCOW2/RAW rootfs disks.</string>
+
+    <string name="runtime_title">Runtime &amp; Export</string>
+    <string name="runtime_preflight">Pre-Flight Diagnostics</string>
+    <string name="runtime_attempt_launch">Invoke Backend Adapter</string>
+    <string name="runtime_copy_config">Copy Config</string>
+    <string name="runtime_export_config">Save File</string>
+    <string name="runtime_setup_guide">Native Integration Steps</string>
+</resources>

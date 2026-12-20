@@ -1,0 +1,6 @@
+{
+  "name": "ArmVirt",
+  "description": "ARM64 virtualization control plane for Android with live AVF/pKVM hardware probing, Room-persisted VM and VirtIO configuration, verified kernel/rootfs image picking, and hybrid AVF/QEMU launch export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
